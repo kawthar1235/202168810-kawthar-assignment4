@@ -1,6 +1,6 @@
 # 🌐 Assignment 3 – Advanced Portfolio Website
 
-This project is an enhanced version of my portfolio website developed as part of **Assignment 3 – Advanced Functionality** .
+This project is an enhanced version of my portfolio website developed as part of **Assignment 4 ** .
 It demonstrates advanced JavaScript concepts, dynamic UI behavior, and state management.
 
 ---
